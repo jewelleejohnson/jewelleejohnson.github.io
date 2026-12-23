@@ -391,7 +391,7 @@ footer a:hover { border-color: var(--accent); }
 <main class="wrap">
   <section class="projects">
     <div class="project" tabindex="0" onclick="openProject('alchemy')">
-      <img src="AVImage/Alchemytree.png" alt="Alchemy tree">
+      <video src="AVImage/Treeanimation_web.mp4" autoplay muted loop playsinline></video>
       <div class="project-title">ALCHEMY</div>
     </div>
 
@@ -462,14 +462,15 @@ function openProject(project) {
   if (project === 'alchemy') {
     content.innerHTML = `
       <div class="overlay-media">
+        <video src="AVImage/Treeanimation_web.mp4" autoplay muted loop playsinline onclick="openViewer(this.outerHTML)"></video>
         <img src="AVImage/Alchemytree.png" alt="Alchemy tree" onclick="openViewer(this.outerHTML)">
       </div>
       <div class="overlay-text">
 ALCHEMY
 
-2026 | Philadelphia, PA
+2026 | Philadelphia
 Gallery exhibition at The Bridge Studio, Kensington
-Tools: TouchDesigner, Blender
+Tools: TouchDesigner, Blender, paper
 
 Alchemy is the art of transformation, and this piece asks what it takes to bring something back to life. I 3D scanned a tree, a symbol of life, and rebuilt it as a point cloud. A camera detects motion in the room, treating movement as a sign of life. When no one is present, the tree decays in autumn tones. As people move, it flourishes into lush green. Your presence is the catalyst to being alive.
       </div>`;
