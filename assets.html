@@ -383,6 +383,11 @@ footer a:hover { border-color: var(--accent); }
 
 <main class="wrap">
   <section class="projects">
+    <div class="project" tabindex="0" onclick="openProject('sewer')">
+      <img src="3d-assets/sewer01.png" alt="">
+      <div class="project-title">SEWER</div>
+    </div>
+
        <div class="project" tabindex="0" onclick="openProject('cyberdeck')">
       <img src="3d-assets/Cyberdeck_01.png" alt="">
       <div class="project-title">(WIP)CYBERDECK</div>
@@ -446,6 +451,23 @@ function openProject(project) {
   const overlay = document.getElementById('overlay');
   const content = document.getElementById('overlayContent');
   document.body.style.overflow = 'hidden';
+
+  if (project === 'sewer') {
+    content.innerHTML = `
+      <div class="overlay-media">
+        <img src="3d-assets/sewer01.png" onclick="openViewer(this.outerHTML)">
+      </div>
+      <div class="overlay-text">
+SEWER
+2026
+Philadelphia, PA
+
+Tools: Blender, ZBrush
+Textures: BlenderKit
+
+An environment study focused mainly on composition, using a sewer scene to explore how arrangement and framing guide the viewer’s eye.
+      </div>`;
+  }
 
   if (project === 'corner') {
     content.innerHTML = `
